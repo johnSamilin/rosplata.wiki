@@ -1,5 +1,7 @@
 Each element in _index.html that contains a message has data-attribute `data-translate-id`. At the same time there is a number of translate files [here](https://github.com/johnSamilin/rosplata/tree/master/translations). File name is the language code, for example `ar.json` stands for `arabic`.
 
+https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry
+
 # How translation files are organized?
 
 Each key of these json files is unique message id. Value is an object with properties:
